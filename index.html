@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ofertas em BRL com pagamento em XRP</title>
+    <link rel="stylesheet" href="styles/style.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/@crossmarkio/sdk@latest/dist/browser.js"></script>
+    <script type="module" src="scripts/app.js"></script>
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>Ofertas em Real convertidas para XRP</h1>
+      <p>
+        Para pagar com XRP, instale e configure a extensão
+        <a href="https://docs.crossmark.io/installing" target="_blank" rel="noreferrer">CROSSMARK Wallet</a>
+        e conecte-se à rede XRPL. Esta página converte automaticamente os preços
+        em BRL para XRP com base na cotação atual.
+      </p>
+    </header>
+
+    <main>
+      <section class="exchange-rate">
+        <h2>Cotação atual</h2>
+        <p id="rate-output" class="rate-output">Carregando cotação do XRP...</p>
+        <button id="refresh-rate" type="button" class="refresh-button">
+          Atualizar cotação
+        </button>
+      </section>
+
+      <section class="offers">
+        <h2>Ofertas disponíveis</h2>
+        <div id="offers-container" class="offers-container"></div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <p>
+        Pagamentos são enviados para a carteira XRPL
+        <strong class="wallet-address">r4ftqGZEM3WpddyoXeEJr5u3t556crbkCB</strong>.
+      </p>
+    </footer>
+  </body>
+</html>
